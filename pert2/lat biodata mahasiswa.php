@@ -10,7 +10,6 @@
     <div id="biodata"></div>
 
     <script>
-        // Membuat variabel biodata mahasiswa
         const nim = "250030521";
         const nama = "Enjelita";
         const kodeJurusan = "SI";
@@ -19,7 +18,6 @@
         const gender = "Perempuan";
         const hobi = ["Memasak", "minum kopi"];
 
-        // Menampilkan biodata pada browser
         document.getElementById("biodata").innerHTML = `
             <p><b>NIM:</b> ${nim}</p>
             <p><b>Nama:</b> ${nama}</p>
